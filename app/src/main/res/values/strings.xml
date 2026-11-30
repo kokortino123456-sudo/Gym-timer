@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">Gym Timer</string>
     <string name="channel_name">Timer finished</string>
-    <string name="channel_description">Plays a sound when your rest timer ends</string>
+    <string name="channel_description">Alert when your rest timer ends (the sound is played by the app)</string>
     <string name="notification_title">Time\'s up!</string>
     <string name="notification_text">Rest is over — next set.</string>
 </resources>

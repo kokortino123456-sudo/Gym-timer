@@ -357,7 +357,7 @@ private fun NotificationBanner(onClick: () -> Unit) {
             .padding(14.dp),
     ) {
         Text(
-            text = "Notifications are off, so you won't hear the timer end. Tap to turn them on.",
+            text = "Notifications are off: you'll hear the sound, but get no alert or vibration. Tap to turn them on.",
             color = Color(0xFFFFB4AB),
             fontSize = 14.sp,
         )

@@ -3,8 +3,7 @@
 
 Three bright bell strikes. Needs numpy and ffmpeg (with libvorbis).
 To use your own sound instead, just replace the .ogg file (keep the name
-timer_done) and bump CHANNEL_ID in Notifications.kt - Android caches a
-channel's sound after it is first created.
+timer_done). The app plays it directly (TimerSound.kt).
 """
 import subprocess
 import wave
